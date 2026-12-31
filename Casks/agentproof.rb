@@ -1,8 +1,8 @@
 cask "agentproof" do
-  version "0.3.4"
-  sha256 "eb1d7b175020ab1738fed6abe1606e487a46a8b8d4fc6ad3f912389a7dd75bcd"
+  version "0.3.4-desktop.2"
+  sha256 "50b1ec7adb812cbb1780efdc0edca34c58c5ebd553f4aad57798931dd3d98b39"
 
-  url "https://github.com/GravyPouch/agentproof-releases/releases/download/v#{version}-desktop.1/agentproof-#{version}-aarch64-apple-darwin.zip"
+  url "https://github.com/GravyPouch/agentproof-releases/releases/download/v#{version}/agentproof-#{version}-aarch64-apple-darwin.zip"
   name "AgentProof"
   desc "Desktop and terminal coding agent"
   homepage "https://isagentproof.com/"
